@@ -1,0 +1,107 @@
+newmtl mat_Organik_Body
+Kd 0.180 0.620 0.300
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Organik_Lid
+Kd 0.148 0.508 0.246
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Organik_Handle
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Organik_Hinge
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Organik_Label
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+map_Kd tex_Organik.png
+
+newmtl mat_Anorganik_Body
+Kd 0.960 0.760 0.050
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Anorganik_Lid
+Kd 0.787 0.623 0.041
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Anorganik_Handle
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Anorganik_Hinge
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_Anorganik_Label
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+map_Kd tex_Anorganik.png
+
+newmtl mat_B3_Body
+Kd 0.830 0.180 0.180
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Lid
+Kd 0.681 0.148 0.148
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Handle
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Hinge
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Label
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+map_Kd tex_B3.png

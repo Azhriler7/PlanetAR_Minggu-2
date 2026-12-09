@@ -1,0 +1,35 @@
+newmtl mat_B3_Body
+Kd 0.830 0.180 0.180
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Lid
+Kd 0.681 0.148 0.148
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Handle
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Hinge
+Kd 0.220 0.230 0.250
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+
+newmtl mat_B3_Label
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0.15 0.15 0.15
+Ns 30
+d 1
+map_Kd tex_B3.png

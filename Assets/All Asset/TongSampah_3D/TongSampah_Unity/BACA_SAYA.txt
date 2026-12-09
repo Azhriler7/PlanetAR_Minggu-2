@@ -1,0 +1,11 @@
+Tong Sampah Indonesia (3 jenis): Organik (hijau), Anorganik (kuning), B3 (merah)
+Satuan: meter, Y ke atas, sisi depan menghadap +Z. Tinggi sekitar 1 m.
+
+Cara pakai di Unity:
+1. Drag seluruh isi folder ini (obj, mtl, png) ke Assets/ sekaligus.
+2. Pilih file .obj, Inspector > Model > Scale Factor = 1.
+3. Kalau warna atau label hilang: tab Materials > Extract Materials, lalu
+   set Shader ke "Universal Render Pipeline/Lit" dan isi Base Map dengan tex_*.png.
+4. Untuk AR di Ground Plane: letakkan model di bawah Ground Plane Stage,
+   Scale sekitar 0.3 (supaya tidak sebesar aslinya).
+5. TongSampah_Set3.obj berisi ketiga tong berjajar (lebar sekitar 1.9 m).
